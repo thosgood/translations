@@ -1,4 +1,4 @@
-## 2 {#i-section-2}
+### 2 {#i-section-2}
 
 ::: {.content-hidden}
 {{< include ../macros.qmd >}}
@@ -16,11 +16,11 @@ For every closed point $x$ of $\Spec(A)$, defined by some maximal ideal $m_x$ of
 the point $x$ defines a conjugation class of "Frobenius substitutions" $\varphi_x\in\pi_1(\Spec(A),\overline{K})$.
 We set $q_x=\#k_x$ and $F_x=\varphi_x^{-1}$.
 
-Let $K$ be a field of finite type over the prime field of characteristic $p$, let $\overline{K}$ be an algebraic closure of $K}, let $l$ be a prime number $\neq p$, and let $H$ be a $\ZZ_l$-module (or a $\QQ_l$-module) of finite type endowed with a continuous action $\rho$ of $\Gal(\overline{K}/K)$.
+Let $K$ be a field of finite type over the prime field of characteristic $p$, let $\overline{K}$ be an algebraic closure of $K$, let $l$ be a prime number $\neq p$, and let $H$ be a $\ZZ_l$-module (or a $\QQ_l$-module) of finite type endowed with a continuous action $\rho$ of $\Gal(\overline{K}/K)$.
 We will still suppose in what follows that there exists an $A$ as above, with $l$ invertible in $A$, and such that $\rho$ factors through $\pi_1(\Spec(A),\overline{K}) = \Gal(K_\mathrm{nr}/K)$.
 We say that $H$ is **pure of weight $n$** if, for every closed point $x$ of an non-empty open subset of $\Spec(A)$, the eigenvalues $\alpha$ of $F_x$ acting on $H$ are algebraic integers whose complex conjugates are all of absolute value $|\alpha|=q_x^{n/2}$.
 
-::: {.rmenv #i-principle-2.1 number="2.1" taxon="Principle"}
+::: {.rmenv #i-principle-2.1 number="2.1" taxon="Principle" latex="{Principle 2.1}"}
 If the Galois module $H$ "comes from algebraic geometry", then there exists a (unique) increasing filtration $W$ on $H_{\QQ_l}=H\otimes_{\ZZ_l}\QQ_l$ (the "**weight filtration**") that is Galois invariant and such that $\Gr_n^W(H)$ is pure of weight $n$.
 :::
 

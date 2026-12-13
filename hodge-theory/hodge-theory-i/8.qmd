@@ -1,4 +1,4 @@
-## 8 {#i-section-8}
+### 8 {#i-section-8}
 
 ::: {.content-hidden}
 {{< include ../macros.qmd >}}
@@ -10,7 +10,7 @@ By Grothendieck, we know ([@ST1968, Appendix]) that a subgroup of finite index o
 By replacing $V$ with a finite extension, we arrive to the case where the action of all of $I$ is unipotent (the *semi-stable* case);
 it then factors as the largest pro-$l$-group $I_l$ that is a quotient of $I$, and canonically isomorphic to $\ZZ_l(1)$.
 
-::: {.rmenv #i-principle-8.1 number="8.1" taxon="Principle"}
+::: {.rmenv #i-principle-8.1 number="8.1" taxon="Principle" latex="{Principle 8.1}"}
 In the semi-stable case, if the Galois module $H$ "comes from algebraic geometry", then there exists a (unique) increasing filtration $W$ of $H$ (the "*weight filtration*") such that $I$ acts trivially on $\Gr_n^W(H)$, and such that $\Gr_n^W(H)$, as a Galois module under $\Gal(\overline{k}/k)\simeq\Gal(\overline{K}/K)/I$, is pure of weight $n$.
 :::
 
@@ -37,7 +37,7 @@ $$
 \tag{8.4}
 $$
 
-::: {.rmenv #i-subsection-8.5 number="8.5"}
+::: {.rmenv #i-subsection-8.5 number="8.5" latex="{8.5}"}
 If $X$ is a non-singular projective variety over an algebraically closed field $k_0$, then we define
 $$
   L\colon \ZZ_l(-1)\otimes \HH^\bullet(X,\ZZ_l)
