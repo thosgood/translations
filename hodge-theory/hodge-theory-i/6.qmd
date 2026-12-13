@@ -1,5 +1,9 @@
 ## 6 {#i-section-6}
 
+::: {.content-hidden}
+{{< include ../macros.qmd >}}
+:::
+
 Let $X$ be a smooth projective variety over $\CC$, let $D=\sum_1^n D_i$ be a normal crossing divisor in $X$, with $D_i$ all smooth divisors, and let $j$ be the inclusion of $U=X\setminus D$ into $X$.
 For $Q\subset[1,n]$, we set $D_q=\bigcap_{i\in Q}D_i$.
 

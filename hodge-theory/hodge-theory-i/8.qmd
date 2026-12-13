@@ -1,5 +1,9 @@
 ## 8 {#i-section-8}
 
+::: {.content-hidden}
+{{< include ../macros.qmd >}}
+:::
+
 Let $\Spec(V)$ be the spectrum of a Henselian discrete valuation ring (a *Henselian trait*) with field of fractions $K$, and residue field $k$ that is of finite type over the prime field of characteristic $p$.
 Let $\overline{K}$ be an algebraic closure of $K$, and let $H$ be a vector space of finite dimension over $\QQ_l$ (for $l\neq p$) on which $\Gal(\overline{K}/K)$ acts continuously.
 By Grothendieck, we know ([@ST1968, Appendix]) that a subgroup of finite index of the inertia group $I$ acts unipotently.
