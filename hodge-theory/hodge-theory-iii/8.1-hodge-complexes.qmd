@@ -1,8 +1,8 @@
----
-title: 8.1 Hodge complexes
----
+## 8.1 Hodge complexes
 
+::: {.content-hidden}
 {{< include ../macros.qmd >}}
+:::
 
 
 :::: {.rmenv #env-iii-8.1.1 number="8.1.1"}
@@ -226,7 +226,7 @@ ii. We have
       = \sum_{\substack{\alpha=\gamma-\beta\\b=\alpha+\beta}} \HH^\alpha(\Gr_\beta^W K^{\bullet\gamma})
     \tag{8.1.15.1}
     $$
-
+    where the complex $({}_{\delta(W,L)}E_1^{\bullet b},d_1)$ is the simple complex associated to the double complex of Hodge $A\otimes\QQ$-structures of weight $b$ given by
     $$
       \small
       \begin{CD}

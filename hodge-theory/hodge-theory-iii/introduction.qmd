@@ -1,8 +1,4 @@
----
-title: Introduction
----
-
-{{< include ../macros.qmd >}}
+## Introduction
 
 \oldpage{6}
 This article follows [Hodge Theory I](../hodge-theory-i) and [Hodge Theory II](../hodge-theory-ii);
@@ -83,7 +79,7 @@ $$
 $$
 factors through $\HH^\bullet(X,\QQ)\otimes\HH^0(G,\QQ)\subset\HH^\bullet(X,\QQ)\otimes\HH^\bullet(G,\QQ)$.
 
-In [§10](10.1-1-motives.qmd), we interpret in terms of abelian schemes the mixed Hodge structures of pure degree $\{(-1,-1),(-1,0),(0,-1),(0,0)\}$ (see [(0.5)](terminology-and-notation.qmd#iii-0.5)), and we consider in detail the $\HH^1$ of curves.
+In [§10](10.1-1-motives.qmd), we interpret in terms of abelian schemes the mixed Hodge structures of pure degree $\{(-1,-1),(-1,0),(0,-1),(0,0)\}$ (see [(0.5)](#iii-0.5)), and we consider in detail the $\HH^1$ of curves.
 
 The theory developed up until here is an absolute theory (we do not study the functors $\Rd f_*$), and deals only with constant coefficients.
 I conjecture that, if $\mathscr{H}$ is a variation of polarisable Hodge structures (in the sense of Griffiths [@G1970a]) on a scheme $X$, then the cohomology of $X$ with coefficients in the local system $\mathscr{H}$ is endowed with a natural mixed Hodge structure.

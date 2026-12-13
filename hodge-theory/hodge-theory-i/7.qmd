@@ -1,0 +1,28 @@
+## 7 {#i-section-7}
+
+::: {.content-hidden}
+{{< include ../macros.qmd >}}
+:::
+
+In integer cohomology, for the usual topology, the Leray spectral sequence for $j$ is of the form
+$$
+  {'E_2}^{pq}
+  = \bigoplus_{\#Q=q} \HH^p(D_Q,\ZZ)
+  \To H^{p+q}(U,\ZZ).
+\tag{7.1}
+$$
+
+\oldpage{428}
+Since each $D_Q$ is a non-singular projective variety, ${'E_2}^{pq}$ is endowed with a Hodge structure of weight $p$.
+We set $E_2^{pq}={'E_2}^{pq}\otimes\ZZ(-q)$ (a Hodge structure of weight $p+2q$).
+As an abelian group, $E_2^{pq}={'E_2}^{pq}$;
+it is interesting to consider (7.1) as a spectral sequence with initial page $E_2^{pq}$.
+By [§3](#i-section-3), we should expect for $d_2\colon E_2^{pq}\to E_2^{p+2,q-1}$ to be a morphism of Hodge structures.
+We prove this by thinking of $d_2$ as a Gysin morphism.
+Then $E_3^{pq}$ is endowed with a Hodge structure of weight $p+2q$.
+By [§3](#i-section-3), we expect, *modulo torsion*, for the spectral sequence (6.2)^[[*Trans.*] The original refers to (6.4) instead of (6.2), but this seems to be a typo.] to degenerate at the $E_3$ page (i.e. $E_3=E_\infty$), and for the vanishing of the $d_r$ (for $r\geq3$) to be an application of [§5](#i-section-5).
+This programme was successfully completed in [[Hodge Theory II, §3.2]](hodge-theory-ii/3.2-mixed-hodge-theory).
+There, we *define* the weight filtration of $\HH^\bullet(U,\QQ)$ as the abutment of (7.1), up to renumbering (6.3).
+
+In fact, to endow the cohomology groups $\HH^\bullet$ with a mixed Hodge structure, the key point has always been, up until now, to find a spectral sequence $E$ abutting to $H^\bullet$ such that the $l$-adic analogue of $E_2^{pq}$ be conjecturally pure (of weight $p+2q$);
+$E_2^{pq}$ should then carry a natural Hodge structure (of weight $p+2q$), and the filtration $W$ is then the abutment of $E$.

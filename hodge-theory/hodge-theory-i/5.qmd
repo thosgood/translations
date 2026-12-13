@@ -1,0 +1,15 @@
+## 5 {#i-section-5}
+
+::: {.content-hidden}
+{{< include ../macros.qmd >}}
+:::
+
+If $f\colon H\to H'$ is a Galois-compatible morphism between $\QQ_l$-vector spaces of different weights, then $f=0$.
+Similarly, if $f\colon H\to H'$ is a morphism of pure mixed Hodge structures of different weights, then $f$ is torsion.
+A more useful remark is
+
+::: {.itenv #i-scholium taxon="Scholium"}
+Let $H$ and $H'$ be Hodge structures of weight $n$ and $n'$ (respectively), with $n>n'$.
+Let $f\colon H_\QQ\to H'_\QQ$ be a homomorphism such that $f\colon H_\CC\to H'_\CC$ respects $F$.
+Then $f=0$.
+:::

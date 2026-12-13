@@ -1,0 +1,249 @@
+% TODO: fix itenv / rmenv not working (does quarto still need `latex={}`?)
+% TODO: fix ToC (see below)
+% TODO: hide "About this translation" section from PDF
+
+\documentclass[british,openany]{memoir}
+
+\usepackage[margin=1.2in]{geometry}
+
+\title{Hodge Theory I, II, and III}
+\author{Pierre Deligne}
+\date{1970--1974}
+
+% Standard
+\usepackage{amssymb,amsmath,amscd}
+\usepackage{enumerate}
+\usepackage{tikz-cd}
+\usepackage{mathtools}
+\usepackage{booktabs}
+
+
+% Bibliography
+\usepackage[backend=biber,maxnames=99,maxalphanames=4]{biblatex}
+\addbibresource{hodge-theory.bib}
+
+
+% Colours
+\usepackage{xcolor}
+
+
+% Fonts
+\usepackage{mathrsfs}
+% \usepackage{fouriernc}
+\usepackage{Baskervaldx}
+
+
+% Things for Quarto/pandoc
+\usepackage{bookmark}
+\usepackage{calc,array}
+\usepackage{longtable}
+\providecommand{\tightlist}{%
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\usepackage{float}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+% Table of contents
+% TODO: make parts look like chapters, and chapters look like sections
+
+
+% Sections
+\setcounter{secnumdepth}{-2}
+\usepackage{titlesec}
+\titleclass{\part}{top}
+\titleformat{\part}
+  {\Huge\scshape}{\thepart}{1em}{}
+\titleclass{\chapter}{straight}
+\titleformat{\chapter}
+  {\huge}{\thechapter}{1em}{}
+
+
+% Header and footer
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{datetime2}
+\pagestyle{fancy}
+\fancypagestyle{plain}{}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\small\thepage\ of \pageref*{LastPage}}
+\lfoot{\footnotesize Build date: \today}
+
+
+% Theorem environments
+\usepackage{amsthm}
+\newenvironment{itenv}[1]
+  {\phantomsection\par\smallskip\noindent\textbf{#1.}\itshape}
+  {\par\smallskip}
+\newenvironment{rmenv}[1]
+  {\phantomsection\par\smallskip\noindent\textbf{#1.}\rmfamily}
+  {\par\smallskip}
+
+
+% Shortcuts
+\newcommand{\oldpage}[1]{\marginpar{\footnotesize$$\Big\vert$$ \textit{p.~#1}}}
+
+
+% Hyperref
+\usepackage{hyperref}
+\hypersetup{colorlinks,linkcolor={purple!50!black},citecolor={purple!50!black},urlcolor={purple!80!black}}
+
+
+\renewcommand{\abstractname}{Translator's note}
+
+
+% Macros
+\newcommand{\from}{\leftarrow}
+\newcommand{\simto}{\xrightarrow{\sim}}
+\newcommand{\simfrom}{\xleftarrow{\sim}}
+\newcommand{\To}{\Rightarrow}
+
+\newcommand{\field}[1]{\mathbb{#1}}
+\newcommand{\NN}{\field{N}}
+\newcommand{\ZZ}{\field{Z}}
+\newcommand{\QQ}{\field{Q}}
+\newcommand{\RR}{\field{R}}
+\newcommand{\CC}{\field{C}}
+\newcommand{\PP}{\field{P}}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\MM}{\mathbb{M}}
+
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Ker}{\operatorname{Ker}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+
+\newcommand{\HH}{\operatorname{H}}
+\newcommand{\bHH}{\operatorname{\mathbb{H}}}
+\newcommand{\sHH}{\operatorname{\mathscr{H}}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\Coim}{\operatorname{Coim}}
+\newcommand{\Coker}{\operatorname{Coker}}
+\newcommand{\op}{\circ}
+\newcommand{\iHom}{\underline{\Hom}}
+\newcommand{\Dec}{\operatorname{Dec}}
+\newcommand{\Rd}{\mathrm{R}}
+\newcommand{\Ld}{\mathrm{L}}
+
+\newcommand{\Gm}{\mathbb{G}_\mathrm{m}}
+\newcommand{\ori}{\operatorname{or}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\mm}{\mathrm{m}}
+\newcommand{\an}{\mathrm{an}}
+\newcommand{\cc}{\mathrm{c}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\Ob}{\operatorname{Ob}}
+
+\newcommand{\sq}{\operatorname{sq}}
+\newcommand{\cosq}{\operatorname{cosq}}
+\newcommand{\simp}{\mathrm{s}}
+\newcommand{\DD}{\mathrm{D}}
+\newcommand{\KK}{\mathrm{K}}
+\newcommand{\FF}{\mathrm{F}}
+\newcommand{\BB}{\mathrm{B}}
+
+\newcommand{\Sym}{\operatorname{Sym}}
+\renewcommand{\mod}{\operatorname{mod}}
+\newcommand{\rec}{\mathrm{rec}}
+\newcommand{\Lotimes}{\overset{\Ld}{\otimes}}
+\newcommand{\Lboxtimes}{\overset{\Ld}{\boxtimes}}
+
+\newcommand{\ev}{\mathrm{ev}}
+\newcommand{\DR}{\mathrm{DR}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Ga}{\mathbb{G}_\mathrm{a}}
+
+\newcommand{\Biext}{\operatorname{Biext}}
+\newcommand{\bBiext}{\operatorname{\textbf{Biext}}}
+
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\II}{\operatorname{I}}
+\newcommand{\IIII}{\operatorname{II}}
+
+\newcommand{\sh}[1]{\mathscr{#1}}
+\newcommand{\cat}[1]{\mathscr{#1}}
+\newcommand{\Cat}[1]{\mathsf{#1}}
+\newcommand{\ourrar}[2]{\,\overset{#1}{\underset{#2}{\rightrightarrows}}\,}
+\newcommand{\modcat}[1]{#1\mathsf{-mod}}
+\newcommand{\dgmodcat}[1]{\modcat{#1}_\mathsf{DG}}
+\newcommand{\dgmodpluscat}[1]{\modcat{#1}_{\mathsf{DG}^+}}
+\newcommand{\cosimpmodcat}[1]{\modcat{#1}_\mathsf{cosimp}}
+
+
+
+%% Document %%
+
+\begin{document}
+
+\maketitle
+\thispagestyle{fancy}
+
+\setcounter{footnote}{0}
+
+\begin{abstract}
+  This document is a translation by \href{https://thosgood.net}{Tim Hosgood} of the three following papers by \textbf{P.~Deligne}:
+  \begin{quote}
+    ``Théorie de Hodge I''.
+
+    \emph{Actes du Congrès International des Mathématiciens}~\textbf{1} (1970) pp.~425--430.
+    
+    \href{https://publications.ias.edu/node/359}{publications.ias.edu/node/359}
+
+    \medskip
+
+    ``Théorie de Hodge II''.
+    
+    \emph{Publications Mathématiques de l'IHÉS}~\textbf{40} (1971) pp.~5--58.
+    
+    \href{https://publications.ias.edu/node/361}{publications.ias.edu/node/361}
+
+    \medskip
+
+    ``Théorie de Hodge III''.
+
+    \emph{Publications Mathématiques de l'IHÉS}~\textbf{44} (1974) pp.~5--77.
+
+    \href{https://publications.ias.edu/node/373}{publications.ias.edu/node/373}
+  \end{quote}
+
+  The translator takes full responsibility for any errors introduced in this document, and claims no rights to any of the original contents within.
+  This translation is for personal (human) use only.
+  For more information see \href{https://thosgood.net/translations}{thosgood.net/translations}.
+\end{abstract}
+
+\tableofcontents
+\bigskip
+
+%% Content %%
+
+$body$
+
+
+% Bibliography
+\nocite{*}
+\printbibliography[heading=bibintoc,title=Bibliography]
+
+\end{document}
