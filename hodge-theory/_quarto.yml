@@ -22,10 +22,21 @@ book:
   chapters:
     - text: "*About this translation*"
       href: index.qmd
-    - text: "**Hodge Theory I**"
-      href: hodge-theory-i/index.qmd
-    - text: "**Hodge Theory II**"
-      href: hodge-theory-ii/index.qmd
+    - part: "**Hodge Theory I**"
+      chapters:
+        - hodge-theory-i/introduction.qmd
+        - hodge-theory-i/1.qmd
+        - hodge-theory-i/2.qmd
+        - hodge-theory-i/3.qmd
+        - hodge-theory-i/4.qmd
+        - hodge-theory-i/5.qmd
+        - hodge-theory-i/6.qmd
+        - hodge-theory-i/7.qmd
+        - hodge-theory-i/8.qmd
+        - hodge-theory-i/9.qmd
+    - part: "**Hodge Theory II**"
+      chapters:
+        - hodge-theory-ii/introduction.qmd
     - part: "1. Filtrations"
       chapters:
         - hodge-theory-ii/1.1-filtered-objects.qmd
@@ -47,8 +58,10 @@ book:
         - hodge-theory-ii/4.2-the-semi-simplicity-theorem.qmd
         - hodge-theory-ii/4.3-supplement-to-D1968.qmd
         - hodge-theory-ii/4.4-homomorphisms-of-abelian-schemes.qmd
-    - text: "**Hodge Theory III**"
-      href: hodge-theory-iii/index.qmd
+    - part: "**Hodge Theory III**"
+      chapters:
+        - hodge-theory-iii/introduction.qmd
+        - hodge-theory-iii/terminology-and-notation.qmd
     - part: "5. Cohomological descent"
       chapters:
         - hodge-theory-iii/5.1-simplicial-topological-spaces.qmd
